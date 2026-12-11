@@ -33,7 +33,7 @@ const About = () => {
             <div>
               <p className="grid-headtext">Hi, I’m Pachaiyappan</p>
               <p className="grid-subtext">
-                Full-Stack Software Engineer with 2.5+ years of experience
+                Software Engineer with 2.5+ years of experience
                 building scalable apps with TypeScript, Node.js, and
                 React/Next.js. Strong focus on backend engineering,
                 microservices, event-driven systems, and API performance.

@@ -3,6 +3,7 @@ import { Canvas } from "@react-three/fiber";
 import { Leva } from "leva";
 import { Suspense } from "react";
 import { useMediaQuery } from "react-responsive";
+import { ReactTyped } from "react-typed";
 
 import CanvasErrorBoundary from "../components/CanvasErrorBoundary.jsx";
 import Cube from "../components/Cube.jsx";
@@ -13,7 +14,6 @@ import ReactLogo from "../components/ReactLogo.jsx";
 import Rings from "../components/Rings.jsx";
 import Target from "../components/Target.jsx";
 import { calculateSizes } from "../constants/index.js";
-import { ReactTyped } from "react-typed";
 
 const Hero = () => {
   // Use media queries to determine screen size
@@ -29,16 +29,15 @@ const Hero = () => {
         <p className="sm:text-3xl text-xl font-medium text-white text-center font-generalsans">
           Hi, I am Pachaiyappan <span className="waving-hand">👋</span>
         </p>
-        <p className="hero_tag text-gray_gradient">
+        <p className="hero_tag text-gray_gradient min-h-[1.25em]">
           <ReactTyped
-            strings={[
-              "Full-Stack Software Engineer",
-              "Backend Engineer",
-              "Node.js · React · Next.js",
-            ]}
-            typeSpeed={50}
-            backSpeed={30}
+            strings={["Software Engineer", "Full-Stack · Backend"]}
+            typeSpeed={60}
+            backSpeed={40}
+            backDelay={1800}
             loop
+            showCursor
+            cursorChar="|"
           />
         </p>
       </div>
