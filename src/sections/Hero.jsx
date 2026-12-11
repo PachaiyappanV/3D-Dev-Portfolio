@@ -4,7 +4,6 @@ import { Leva } from "leva";
 import { Suspense } from "react";
 import { useMediaQuery } from "react-responsive";
 
-import Button from "../components/Button.jsx";
 import CanvasErrorBoundary from "../components/CanvasErrorBoundary.jsx";
 import Cube from "../components/Cube.jsx";
 import { HackerRoom } from "../components/HackerRoom.jsx";
@@ -72,16 +71,6 @@ const Hero = () => {
             </Suspense>
           </Canvas>
         </CanvasErrorBoundary>
-      </div>
-
-      <div className="absolute bottom-7 left-0 right-0 w-full z-10 c-space ">
-        <a href="Pachaiyappan.pdf" className="w-fit" download>
-          <Button
-            name="Download Resume"
-            isBeam
-            containerClass="sm:w-fit min-w-60"
-          />
-        </a>
       </div>
     </section>
   );

@@ -29,19 +29,6 @@ const Footer = () => {
             className="w-1/2 h-1/2"
           />
         </a>
-
-        <a
-          className="social-icon"
-          href="https://x.com/214Pachaiyappan"
-          target="_blank"
-          rel="noreferrer noopener"
-        >
-          <img
-            src="/assets/twitter.svg"
-            alt="twitter"
-            className="w-1/2 h-1/2"
-          />
-        </a>
       </div>
 
       <p className="text-white-500">
