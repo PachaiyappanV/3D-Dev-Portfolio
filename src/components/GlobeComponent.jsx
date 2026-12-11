@@ -25,11 +25,14 @@ const GlobeComponent = () => {
   }, []);
 
   return (
-    <div ref={globeContainerRef}>
+    <div
+      ref={globeContainerRef}
+      className="w-full h-full flex items-center justify-center overflow-hidden"
+    >
       <Globe
         ref={globeRef}
-        height={350}
-        width={350}
+        height={280}
+        width={280}
         backgroundColor="rgba(0, 0, 0, 0)"
         backgroundImageOpacity={0.5}
         showAtmosphere

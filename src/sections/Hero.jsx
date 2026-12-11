@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import { useMediaQuery } from "react-responsive";
 
 import Button from "../components/Button.jsx";
+import CanvasErrorBoundary from "../components/CanvasErrorBoundary.jsx";
 import Cube from "../components/Cube.jsx";
 import { HackerRoom } from "../components/HackerRoom.jsx";
 import HeroCamera from "../components/HeroCamera.jsx";
@@ -32,9 +33,9 @@ const Hero = () => {
         <p className="hero_tag text-gray_gradient">
           <ReactTyped
             strings={[
-              "Front-End Developer",
-              "Full-Stack Developer",
-              "Web Developer",
+              "Full-Stack Software Engineer",
+              "Backend Engineer",
+              "Node.js · React · Next.js",
             ]}
             typeSpeed={50}
             backSpeed={30}
@@ -44,31 +45,33 @@ const Hero = () => {
       </div>
 
       <div className="w-full h-full absolute inset-0">
-        <Canvas className="w-full h-full">
-          <Suspense fallback={<CanvasLoader />}>
-            {/* To hide controller */}
-            <Leva hidden />
-            <PerspectiveCamera makeDefault position={[0, 0, 30]} />
+        <CanvasErrorBoundary>
+          <Canvas className="w-full h-full">
+            <Suspense fallback={<CanvasLoader />}>
+              {/* To hide controller */}
+              <Leva hidden />
+              <PerspectiveCamera makeDefault position={[0, 0, 30]} />
 
-            <HeroCamera isMobile={isMobile}>
-              <HackerRoom
-                scale={sizes.deskScale}
-                position={sizes.deskPosition}
-                rotation={[0.1, -Math.PI, 0]}
-              />
-            </HeroCamera>
+              <HeroCamera isMobile={isMobile}>
+                <HackerRoom
+                  scale={sizes.deskScale}
+                  position={sizes.deskPosition}
+                  rotation={[0.1, -Math.PI, 0]}
+                />
+              </HeroCamera>
 
-            <group>
-              <Target position={sizes.targetPosition} />
-              <ReactLogo position={sizes.reactLogoPosition} />
-              <Rings position={sizes.ringPosition} />
-              <Cube position={sizes.cubePosition} />
-            </group>
+              <group>
+                <Target position={sizes.targetPosition} />
+                <ReactLogo position={sizes.reactLogoPosition} />
+                <Rings position={sizes.ringPosition} />
+                <Cube position={sizes.cubePosition} />
+              </group>
 
-            <ambientLight intensity={1} />
-            <directionalLight position={[10, 10, 10]} intensity={0.5} />
-          </Suspense>
-        </Canvas>
+              <ambientLight intensity={1} />
+              <directionalLight position={[10, 10, 10]} intensity={0.5} />
+            </Suspense>
+          </Canvas>
+        </CanvasErrorBoundary>
       </div>
 
       <div className="absolute bottom-7 left-0 right-0 w-full z-10 c-space ">

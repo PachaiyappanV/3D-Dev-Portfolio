@@ -1,3 +1,59 @@
+export const techStack = [
+  // Languages
+  { name: "JavaScript", icon: "/assets/js.png" },
+  { name: "TypeScript", icon: "/assets/typescript.png" },
+  {
+    name: "HTML5",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
+  },
+  {
+    name: "CSS3",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
+  },
+  // Frontend
+  { name: "React", icon: "/assets/react.svg" },
+  { name: "Next.js", icon: "/assets/next.png" },
+  {
+    name: "Redux",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg",
+  },
+  { name: "TanStack", icon: "/tanstack.svg" },
+  { name: "Tailwind", icon: "/assets/tailwindcss.png" },
+  // Backend
+  { name: "Node.js", icon: "/assets/nodejs.png" },
+  { name: "Express", icon: "/assets/express.png" },
+  {
+    name: "Socket.IO",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg",
+  },
+  { name: "BullMQ", icon: "/bullmq.svg" },
+  {
+    name: "PostgreSQL",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
+  },
+  { name: "MongoDB", icon: "/assets/mongo.png" },
+  {
+    name: "Redis",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg",
+  },
+  {
+    name: "RabbitMQ",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg",
+  },
+  { name: "OpenAI", icon: "/assets/gpt.png" },
+  // Cloud & DevOps
+  { name: "AWS", icon: "/assets/aws.png" },
+  {
+    name: "Docker",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+  },
+  {
+    name: "Git",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+  },
+  { name: "GitHub", icon: "/assets/github.svg" },
+];
+
 export const navLinks = [
   {
     id: 1,
@@ -106,9 +162,9 @@ const e = [
 export const myProjects = [
   {
     title: "Opra - AI-Driven Video Messaging Platform",
-    desc: "Opra is an AI-driven video messaging platform designed to revolutionize asynchronous communication. Built with Next.js, React.js, and Tailwind CSS, it delivers seamless user experience. The platform leverages AWS CloudFront for optimized video streaming.  ",
+    desc: "Opra is an asynchronous video messaging platform for workspace-based video sharing and collaboration. Built with Next.js and React, with PostgreSQL for persistence and TanStack Query for server-state management and caching.",
     subdesc:
-      "Key features include AI-powered transcription and summarization with OpenAI Whisper and GPT-3.5-turbo, cross-platform screen recording with Electron.js.",
+      "Includes a cross-platform Electron screen recorder with an Express backend uploading to AWS S3, FFmpeg for audio extraction/compression, and OpenAI Whisper + GPT-3.5-turbo for transcription and summarization.",
     source: "https://github.com/PachaiyappanV/Opra",
     href: "https://opra-six.vercel.app",
     texture: "/textures/project/project5.mp4",
@@ -345,43 +401,62 @@ export const calculateSizes = (isSmall, isMobile, isTablet) => {
 export const experiences = [
   {
     id: 1,
-    name: "TechnoHacks EduTech",
-    pos: "Web Development Intern",
-    duration: "Sep 2023 - Oct 2023",
-    title:
-      "During my internship at TechnoHacks EduTech, I developed several web applications that covered both front-end and back-end tasks. I created a landing page for a company, a currency converter app, and a login page using Node.js for backend with password hashing. These projects allowed me to improve my skills in responsive web design, form validation, backend development, and integrating security measures like password encryption.",
-    icon: "/assets/th.png",
-    animation: "victory",
+    name: "Greentiq",
+    pos: "Software Engineer | Kochi, India (Remote)",
+    duration: "Jun 2024 - Present",
+    points: [
+      "Built a multi-tenant SaaS CRM onboarding 50+ tenants and managing 200K+ leads across a Next.js frontend and Node.js microservices.",
+      "Designed an event-driven messaging platform integrating WhatsApp, Instagram, and Messenger using RabbitMQ and Socket.IO for realtime inbox updates.",
+      "Improved API response times by ~40% through Redis caching, with cached reads under 20ms; implemented REST APIs and gRPC inter-service communication.",
+      "Built lead and opportunity management with EAV custom fields, compound AND/OR filters, and role-based visibility.",
+      "Developed a credit-metered campaign system with BullMQ workers supporting audiences of up to 100K recipients.",
+      "Implemented JWT auth, RBAC, subscription gating, Razorpay payments, and wallet top-ups with automated expiry emails.",
+      "Deployed and operated 6–10 containerized Node.js microservices on AWS EC2 behind an ALB using Docker, ECR, and CI/CD.",
+      "Led a team of 2–3 engineers, guiding technical decisions, reviewing code, and mentoring developers.",
+    ],
+    icon: "/assets/greentiq.png",
   },
   {
     id: 2,
+    name: "TechnoHacks EduTech",
+    pos: "Web Development Intern",
+    duration: "Sep 2023 - Oct 2023",
+    points: [
+      "Built web apps covering front-end and back-end tasks, including a landing page, currency converter, and login flow with password hashing.",
+      "Strengthened skills in responsive design, form validation, and secure authentication.",
+    ],
+    icon: "/assets/th.png",
+  },
+  {
+    id: 3,
     name: "NSIC Technical Services Centre",
     pos: "Full Stack Development Intern",
     duration: "Jun 2023 - Jul 2023",
-    title:
-      "At NSIC, I focused on learning the MERN stack (MongoDB, Express.js, React, and Node.js) and building simple web applications. This experience allowed me to strengthen my understanding of full stack development, though my work primarily involved learning and practice rather than contributing to real-world projects. I gained insights into building dynamic web applications and managing databases effectively.",
+    points: [
+      "Learned the MERN stack (MongoDB, Express.js, React, Node.js) and built practice full-stack web applications.",
+      "Gained experience with dynamic UIs, REST APIs, and database management fundamentals.",
+    ],
     icon: "/assets/nsic.png",
-    animation: "salute",
   },
 ];
 
 export const education = [
   {
     id: 1,
-    name: "Alagappa Chettiar Government College of Engineering & Technology (ACGCET)",
-    pos: "Bachelor of Engineering in Computer Science",
-    duration: "Jul 2021 - May 2024",
+    name: "Alagappa Chettiar Govt College of Engg & Tech",
+    pos: "B.E. in Computer Science and Engineering | CGPA: 7.0/10.0",
+    duration: "Oct 2021 - May 2024",
     title:
-      "Gained a solid foundation in core computer science principles, including algorithms, data structures, software engineering, and database management. Engaged in hands-on projects, particularly in web development, building dynamic and responsive web applications. Coursework included operating systems, networks, and object-oriented programming, preparing me for complex software development tasks.",
+      "Core CS foundation in algorithms, data structures, software engineering, databases, operating systems, networks, and OOP. Built hands-on web development projects alongside coursework.",
     icon: "/assets/clg.png",
   },
   {
     id: 2,
     name: "Coding Ninjas",
-    pos: "Full Stack Web Development",
-    duration: "Mar 2022 - Feb 2023",
+    pos: "Back End | Full Stack Web Development in Node.js",
+    duration: "Certification",
     title:
-      "Specialized in full stack web development with a focus on the MERN stack (MongoDB, Express.js, React, Node.js). This self-paced course involved building simple projects and problem-solving exercises like debugging code and MCQs after each topic. Developed skills in front-end and back-end technologies, RESTful API creation, and state management with React.",
+      "Completed Back End / Full Stack Web Development in Node.js and Front End / Full Stack Web Development certifications, covering MERN fundamentals, REST APIs, and modern front-end development.",
     icon: "/assets/cn.png",
   },
 ];

@@ -2,6 +2,7 @@ import { useState } from "react";
 
 import Button from "../components/Button.jsx";
 import GlobeComponent from "../components/GlobeComponent.jsx";
+import { techStack } from "../constants/index.js";
 
 const About = () => {
   const [hasCopied, setHasCopied] = useState(false);
@@ -17,71 +18,78 @@ const About = () => {
 
   return (
     <section className="c-space my-20" id="about">
-      <div className="grid xl:grid-cols-3 xl:grid-rows-6 md:grid-cols-2 grid-cols-1 gap-5 h-full">
-        <div className="col-span-1 xl:row-span-3">
-          <div className="grid-container">
-            <img
-              src="assets/grid1.png"
-              alt="grid-1"
-              className="w-full sm:h-[276px] h-fit object-contain"
-            />
+      <div className="grid xl:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-5">
+        {/* Top: Profile */}
+        <div className="col-span-1">
+          <div className="grid-container !h-full">
+            <div className="w-full">
+              <img
+                src="/Pachaiyappan.png"
+                alt="Pachaiyappan V"
+                className="w-full h-[260px] sm:h-[300px] rounded-2xl object-cover object-top border-2 border-black-300 shadow-lg"
+              />
+            </div>
 
             <div>
               <p className="grid-headtext">Hi, I’m Pachaiyappan</p>
               <p className="grid-subtext">
-                ✨ Transforming visions into captivating web realities —
-                harmonizing creativity 🎨, tech wizardry 🧙‍♂️, and precision 🔍 to
-                craft immersive, scalable digital experiences. 🌐🚀 Let’s
-                innovate together and reshape the digital landscape! 🌟
+                Full-Stack Software Engineer with 2.5+ years of experience
+                building scalable apps with TypeScript, Node.js, and
+                React/Next.js. Strong focus on backend engineering,
+                microservices, event-driven systems, and API performance.
               </p>
             </div>
           </div>
         </div>
 
-        <div className="col-span-1 xl:row-span-3">
-          <div className="grid-container">
-            <img
-              src="assets/grid2.png"
-              alt="grid-2"
-              className="w-full sm:h-[276px] h-fit object-contain"
-            />
-
-            <div>
-              <p className="grid-headtext">Tech Stack</p>
-              <p className="grid-subtext">
-                I utilize a diverse set of tools and frameworks to build
-                scalable web applications. My expertise in JavaScript, React,
-                Next.js, Node.js, and MongoDB enables me to create innovative
-                solutions that enhance user experiences.
-              </p>
+        {/* Top: Tech Stack */}
+        <div className="col-span-1">
+          <div className="grid-container !h-full">
+            <div className="grid grid-cols-4 gap-3 content-start">
+              {techStack.map((tech) => (
+                <div
+                  key={tech.name}
+                  title={tech.name}
+                  className="tech-stack-item group"
+                >
+                  <img
+                    src={tech.icon}
+                    alt={tech.name}
+                    className="w-8 h-8 sm:w-9 sm:h-9 object-contain"
+                    loading="lazy"
+                  />
+                  <span className="tech-stack-label">{tech.name}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>
 
-        <div className="col-span-1 xl:row-span-4">
-          <div className="grid-container">
-            <div className="rounded-3xl w-full sm:h-[360px] h-fit flex justify-center items-center">
+        {/* Top: Globe */}
+        <div className="col-span-1">
+          <div className="grid-container !h-full">
+            <div className="rounded-3xl w-full h-[240px] sm:h-[260px] flex justify-center items-center overflow-hidden shrink-0">
               <GlobeComponent />
             </div>
             <div>
-              <p className="grid-headtext ">
-                I’m very flexible with time zone communications & locations
+              <p className="grid-headtext">
+                Flexible with time zones & locations
               </p>
               <p className="grid-subtext">
-                I&apos;m based in Chennai, India and open to remote work
-                worldwide.
+                Based in Chennai, India and open to remote work worldwide.
               </p>
-              <Button name="Contact Me" isBeam containerClass="w-full mt-10" />
+              <Button name="Contact Me" isBeam containerClass="w-full mt-6" />
             </div>
           </div>
         </div>
 
-        <div className="xl:col-span-2 xl:row-span-3 xl:max-h-[451px]">
-          <div className="grid-container">
+        {/* Bottom: Passion */}
+        <div className="xl:col-span-2 md:col-span-1">
+          <div className="grid-container !h-full">
             <img
               src="assets/grid3.png"
               alt="grid-3"
-              className="w-full sm:h-[266px] h-fit object-contain"
+              className="w-full sm:h-[220px] h-fit object-contain"
             />
 
             <div>
@@ -95,12 +103,13 @@ const About = () => {
           </div>
         </div>
 
-        <div className="xl:col-span-1 xl:row-span-2 xl:max-h-[267px]">
-          <div className="grid-container">
+        {/* Bottom: Contact */}
+        <div className="col-span-1">
+          <div className="grid-container !h-full justify-between">
             <img
               src="assets/grid4.png"
               alt="grid-4"
-              className="w-full md:h-[126px] sm:h-[276px] h-fit object-cover sm:object-top"
+              className="w-full h-[120px] object-cover object-top rounded-lg"
             />
 
             <div className="space-y-2">

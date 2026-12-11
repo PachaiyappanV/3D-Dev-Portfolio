@@ -87,6 +87,14 @@ body {
     @apply w-10 h-10 rounded-md p-2 bg-neutral-100 bg-opacity-10 backdrop-filter backdrop-blur-lg flex justify-center items-center;
   }
 
+  .tech-stack-item {
+    @apply relative flex flex-col items-center justify-center gap-1 rounded-xl border border-black-300 bg-black-300/40 p-2.5 min-h-[72px] transition-all duration-200 hover:border-white/20 hover:bg-black-300;
+  }
+
+  .tech-stack-label {
+    @apply text-[10px] leading-tight text-[#afb0b6] text-center max-w-full truncate;
+  }
+
   /* clients section */
   .client-container {
     @apply grid md:grid-cols-2 grid-cols-1 gap-5 mt-12;

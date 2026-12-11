@@ -45,7 +45,7 @@ const Footer = () => {
       </div>
 
       <p className="text-white-500">
-        © 2025 Pachaiyappan. All rights reserved.
+        © 2026 Pachaiyappan V. All rights reserved.
       </p>
     </footer>
   );
